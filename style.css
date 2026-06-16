@@ -1,0 +1,64 @@
+.texto-importante{
+    color: red;
+    font-weight: bold;
+}
+
+.botao{
+    background-color: mediumaquamarine;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+
+}
+
+.grande {
+    font-size: 25px;
+    padding: 15px 30px;
+    background-color: green;
+}
+
+.grande:hover {
+   background-color: rgb(48,98,48);
+}
+
+.pequeno{
+    font-size: 12px;
+    padding: 5px 10px;
+    background-color: red;
+}
+
+.pequeno:hover{
+    background-color: #bb5409c9;
+}
+
+.ativo {
+    border: 1px solid #224a06;
+}
+
+#menu-principal {
+    background-color: #eae3a7;
+    padding: 15px}
+
+
+.container {
+    background-color: #e41313;
+}
+
+.centro {
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    text-align: center;
+    background-color: rgb(173, 230, 218)
+}
+
+.centro2{
+    display: grid;
+    place-items: center;
+    height: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    background-color: sandybrown;
+}
